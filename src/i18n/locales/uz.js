@@ -104,4 +104,7 @@ export default {
     deleteTitle: "Yukni o'chirish", 
     deleteMessage: "{{id}} yukini o'chirmoqchimisiz? Bu amalni qaytarib bo'lmaydi." 
   },
+  map: {
+    shipmentsCount: '{{count}} ta yuk',
+  },
 }

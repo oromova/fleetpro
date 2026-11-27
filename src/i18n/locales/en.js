@@ -103,5 +103,8 @@ export default {
   confirm: { 
     deleteTitle: 'Delete shipment', 
     deleteMessage: 'Delete shipment {{id}}? This action cannot be undone.' 
-  }
+  },
+  map: {
+    shipmentsCount: 'Shipments: {{count}}',
+  },
 }
