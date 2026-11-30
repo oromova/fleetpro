@@ -107,4 +107,8 @@ export default {
   map: {
     shipmentsCount: 'Shipments: {{count}}',
   },
+  notFound: {
+  title: 'Page not found',
+  back: 'Back to dashboard',
+},
 }

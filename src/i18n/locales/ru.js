@@ -108,4 +108,8 @@ export default {
   map: {
     shipmentsCount: 'Грузов: {{count}}',
   },
+  notFound: {
+  title: 'Страница не найдена',
+  back: 'Вернуться на дашборд',
+},
 }
