@@ -107,4 +107,8 @@ export default {
   map: {
     shipmentsCount: '{{count}} ta yuk',
   },
+  notFound: {
+  title: 'Sahifa topilmadi',
+  back: 'Dashboard ga qaytish',
+},
 }
