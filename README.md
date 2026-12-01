@@ -67,3 +67,13 @@ City and driver names are translated through a dictionary in the language files.
 ## Workflow
 
 The project follows a GitFlow-style process: feature branches are merged into `develop` through pull requests, and `main` holds the stable, deployed version.
+
+![Dashboard](docs/dashboard.png)
+
+## Screenshots
+
+| Shipments | Drivers | Map 
+
+| ![Shipments](docs/shipments.png) | ![Drivers](docs/drivers.png) | ![Map](docs/map.png) |
+
+<img src="docs/mobile.png" alt="Mobile view" width="300" />
