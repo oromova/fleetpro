@@ -73,7 +73,7 @@ The project follows a GitFlow-style process: feature branches are merged into `d
 ## Screenshots
 
 | Shipments | Drivers | Map 
-|---|---|
+
 | ![Shipments](docs/shipments.png) | ![Drivers](docs/drivers.png) | ![Map](docs/map.png) |
 
 <img src="docs/mobile.png" alt="Mobile view" width="300" />
