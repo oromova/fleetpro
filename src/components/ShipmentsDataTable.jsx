@@ -75,12 +75,12 @@ export default function ShipmentsDataTable({ shipments, onEdit, onDelete }) {
   return (
     <div className="space-y-3">
       <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
-        <table className="w-full text-left text-sm">
+        <table className="w-full min-w-180 text-left text-sm">
           <thead className="bg-slate-50 text-slate-600">
             {table.getHeaderGroups().map((headerGroup) => (
               <tr key={headerGroup.id}>
                 {headerGroup.headers.map((header) => (
-                  <th key={header.id} scope="col" aria-sort={{ asc: 'ascending', desc: 'descending' }[header.column.getIsSorted()] ?? 'none'} className="px-4 py-3">
+                  <th key={header.id} scope="col" aria-sort={{ asc: 'ascending', desc: 'descending' }[header.column.getIsSorted()] ?? 'none'} className="whitespace-nowrap px-4 py-3">
                     <button type="button" onClick={header.column.getToggleSortingHandler()} className="flex cursor-pointer items-center gap-1 font-semibold hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
                       {flexRender(header.column.columnDef.header, header.getContext())}
                       <span aria-hidden="true">{{ asc: '↑', desc: '↓' }[header.column.getIsSorted()] ?? ''}</span>
@@ -95,7 +95,7 @@ export default function ShipmentsDataTable({ shipments, onEdit, onDelete }) {
             {table.getRowModel().rows.map((row) => (
               <tr key={row.id} className="border-t border-slate-100">
                 {row.getVisibleCells().map((cell) => (
-                  <td key={cell.id} className="px-4 py-3">
+                  <td key={cell.id} className="whitespace-nowrap px-4 py-3">
                     {flexRender(cell.column.columnDef.cell, cell.getContext())}
                   </td>
                 ))}
