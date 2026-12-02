@@ -16,7 +16,7 @@ export default function MapPage({ shipments }) {
   )
 
   return (
-    <div className="h-[70vh] overflow-hidden rounded-xl border border-slate-200">
+    <div className="isolate h-[70vh] overflow-hidden rounded-xl border border-slate-200">
       <MapContainer center={[41.0, 64.5]} zoom={6} className="h-full w-full">
         <TileLayer
           attribution="&copy; OpenStreetMap contributors"

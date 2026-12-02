@@ -13,14 +13,14 @@ export default function ShipmentsTable({ shipments }) {
 
   return (
     <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
-      <table className="w-full text-left text-sm">
+      <table className="w-full min-w-180 text-left text-sm">
         <thead className="bg-slate-50 text-slate-600">
           <tr>
-            <th scope="col" className="px-4 py-3">{t('table.id')}</th>
-            <th scope="col" className="px-4 py-3">{t('table.route')}</th>
-            <th scope="col" className="px-4 py-3">{t('table.driver')}</th>
-            <th scope="col" className="px-4 py-3">{t('table.status')}</th>
-            <th scope="col" className="px-4 py-3">{t('table.eta')}</th>
+            <th scope="col" className="whitespace-nowrap px-4 py-3">{t('table.id')}</th>
+            <th scope="col" className="whitespace-nowrap px-4 py-3">{t('table.route')}</th>
+            <th scope="col" className="whitespace-nowrap px-4 py-3">{t('table.driver')}</th>
+            <th scope="col" className="whitespace-nowrap px-4 py-3">{t('table.status')}</th>
+            <th scope="col" className="whitespace-nowrap px-4 py-3">{t('table.eta')}</th>
           </tr>
         </thead>
         <tbody>
