@@ -73,8 +73,8 @@ export default function ShipmentsDataTable({ shipments, onEdit, onDelete }) {
   }
 
   return (
-    <div className="space-y-3">
-      <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+    <div className="min-w-0 max-w-full space-y-3">
+      <div className="relative max-w-full overflow-x-auto rounded-xl border border-slate-200 bg-white">
         <table className="w-full min-w-180 text-left text-sm">
           <thead className="bg-slate-50 text-slate-600">
             {table.getHeaderGroups().map((headerGroup) => (
@@ -106,7 +106,7 @@ export default function ShipmentsDataTable({ shipments, onEdit, onDelete }) {
       </div>
 
       {table.getPageCount() > 1 && (
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between gap-2">
           <button type="button" onClick={() => table.previousPage()} disabled={!table.getCanPreviousPage()} className="cursor-pointer rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-50">{t('table.prev')}</button>
 
           <span aria-live="polite" className="text-sm text-slate-600">{table.getState().pagination.pageIndex + 1} / {table.getPageCount()}</span>

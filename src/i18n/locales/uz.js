@@ -78,6 +78,8 @@ export default {
   },
   modal: {
     title: 'Yangi yuk',
+    editTitle: 'Yukni tahrirlash · {{id}}',
+    status: 'Holati',
     origin: 'Qayerdan',
     destination: 'Qayerga',
     driver: 'Haydovchi',

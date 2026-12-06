@@ -32,6 +32,7 @@ i18n.on('languageChanged', (lng) => {
   try {
     localStorage.setItem(STORAGE_KEY, lng)
   } catch {
+    // localStorage mavjud bo'lmasa, til faqat joriy sessiyada saqlanadi
   }
 })
 
