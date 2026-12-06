@@ -78,6 +78,8 @@ export default {
   },
   modal: {
   title: 'New shipment',
+  editTitle: 'Edit shipment · {{id}}',
+  status: 'Status',
   origin: 'From',
   destination: 'To',
   driver: 'Driver',

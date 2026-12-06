@@ -87,7 +87,7 @@ export default function App() {
           onNewClick={() => setIsModalOpen(true)}
         />
 
-        <main className="mx-auto w-full max-w-6xl space-y-6 p-4 md:p-8">
+        <main className="mx-auto w-full min-w-0 max-w-6xl space-y-6 p-4 md:p-8">
           {isPending && (
             <p role="status" className="rounded-xl border border-slate-200 bg-white p-8 text-center text-sm text-slate-500">
               {t('common.loading')}

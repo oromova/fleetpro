@@ -78,6 +78,8 @@ export default {
   },
   modal: {
   title: 'Новый груз',
+  editTitle: 'Редактирование груза · {{id}}',
+  status: 'Статус',
   origin: 'Откуда',
   destination: 'Куда',
   driver: 'Водитель',

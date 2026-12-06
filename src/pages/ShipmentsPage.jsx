@@ -37,7 +37,7 @@ export default function ShipmentsPage({ shipments, onEdit, onDelete }) {
   }
 
   return (
-    <>
+    <div className="min-w-0 space-y-6">
       <ShipmentsFilters
         search={search}
         onSearchChange={setSearch}
@@ -49,6 +49,6 @@ export default function ShipmentsPage({ shipments, onEdit, onDelete }) {
         onEdit={onEdit}
         onDelete={onDelete}
       />
-    </>
+    </div>
   )
 }
